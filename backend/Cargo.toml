@@ -1,0 +1,19 @@
+[package]
+name = "strike-point-backend"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+actix-web = "4.9"
+actix-multipart = "0.7"
+actix-cors = "0.7"
+tokio = { version = "1.42", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+image = "0.25"
+reqwest = { version = "0.12", features = ["json", "multipart"] }
+dotenv = "0.15"
+uuid = { version = "1.11", features = ["v4", "serde"] }
+futures-util = "0.3"
+env_logger = "0.11"
+log = "0.4"
